@@ -6,8 +6,10 @@ A simple number guessing game written in C. The program randomly generates a sec
 
 Compile the program using a standard C compiler like gcc:
 
-gcc guess_game.c -o guess_game  
+```bash
+gcc -x c secretnum -o guess_game
 ./guess_game
+```
 
 ---
 
